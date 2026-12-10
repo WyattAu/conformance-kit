@@ -1,0 +1,22 @@
+[package]
+name = "conformance-kit"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Golden-fixture conformance harness: estate.data fixture loading and tolerance comparison for numeric code"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/WyattAu/conformance-kit"
+keywords = ["conformance", "golden-tests", "fixtures", "quant", "testing"]
+categories = ["development-tools::testing"]
+exclude = [".github/"]
+
+[features]
+default = []
+std = ["dep:serde_json"]
+json = ["std"]
+
+[dependencies]
+serde_json = { version = "1", features = ["std"], optional = true }
+
+[dev-dependencies]
+serde_json = "1"
