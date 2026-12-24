@@ -1,0 +1,220 @@
+{
+  "data": {
+    "collected_at": "2026-12-24T14:45:25Z",
+    "commit": "5fa9bb8",
+    "families": {
+      "cargo": {
+        "data": {
+          "crate": "conformance-kit",
+          "downloads": 85,
+          "downloads_recent": 85,
+          "source": "https://crates.io/crates/conformance-kit",
+          "status": "ok",
+          "version_local": "0.1.0",
+          "version_published": "0.1.0",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-24T14:45:22Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-21T13:48:07Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.167,
+          "repo": "WyattAu/conformance-kit",
+          "runs_completed": 6,
+          "runs_success": 1,
+          "source": "https://github.com/WyattAu/conformance-kit/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-24T14:45:23Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2021",
+          "features": 3,
+          "files": 2,
+          "lines": 245,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 0,
+          "unwrap_expect": 5
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-24T14:45:24Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "conformance-kit",
+              "direct_deps": 1,
+              "downloads": 85,
+              "github": "WyattAu/conformance-kit",
+              "license": null,
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 0,
+              "stars": 0,
+              "version": "0.1.0",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-24T14:45:25Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 2
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-24T14:45:25Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 3,
+          "contributors": 1,
+          "last_commit_age_days": 9,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-24T14:45:25Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 2,
+          "duplicate_crates": 0,
+          "duplicates": [],
+          "lock_packages": 12,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-24T14:45:25Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2021",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-24T14:45:24Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [],
+          "advisories_open": 0,
+          "source": "cargo audit (conformance-kit)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-24T14:45:24Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/conformance-kit/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-24T14:45:25Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/conformance-kit",
+        "unit": "text",
+        "value": "0.1.0"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/conformance-kit",
+        "unit": "count",
+        "value": 85
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/conformance-kit/actions",
+        "unit": "ratio",
+        "value": 0.167
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/conformance-kit/actions",
+        "unit": "count",
+        "value": 6
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 0
+      }
+    ],
+    "repo": "conformance-kit",
+    "repo_slug": "WyattAu/conformance-kit"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-24T14:45:25Z",
+  "ver": 1
+}
