@@ -28,8 +28,8 @@ for c in conformance_kit::compare_series(&expected, &actual, 1e-9) {
 <tr><td>cargo.version.published</td><td>0.1.0</td><td></td></tr>
 <tr><td>downloads</td><td>89</td><td></td></tr>
 <tr><td>crate_count</td><td>1</td><td></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>12.5 %</td><td></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>8</td><td></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>11.1 %</td><td></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>9</td><td></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td></td></tr>
 </table>
 </td>
