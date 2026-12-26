@@ -1,13 +1,13 @@
 {
   "data": {
-    "collected_at": "2026-12-24T14:45:25Z",
-    "commit": "5fa9bb8",
+    "collected_at": "2026-12-26T13:03:17Z",
+    "commit": "e8e78a0",
     "families": {
       "cargo": {
         "data": {
           "crate": "conformance-kit",
-          "downloads": 85,
-          "downloads_recent": 85,
+          "downloads": 89,
+          "downloads_recent": 89,
           "source": "https://crates.io/crates/conformance-kit",
           "status": "ok",
           "version_local": "0.1.0",
@@ -16,18 +16,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-24T14:45:22Z",
+        "updated_at": "2026-12-26T13:03:14Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-21T13:48:07Z",
+            "at": "2026-12-25T07:37:37Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.167,
+          "pass_rate": 0.125,
           "repo": "WyattAu/conformance-kit",
-          "runs_completed": 6,
+          "runs_completed": 8,
           "runs_success": 1,
           "source": "https://github.com/WyattAu/conformance-kit/actions",
           "status": "ok",
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-24T14:45:23Z",
+        "updated_at": "2026-12-26T13:03:14Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-24T14:45:24Z",
+        "updated_at": "2026-12-26T13:03:16Z",
         "ver": 1
       },
       "competitors": {
@@ -61,7 +61,7 @@
             {
               "crate": "conformance-kit",
               "direct_deps": 1,
-              "downloads": 85,
+              "downloads": 89,
               "github": "WyattAu/conformance-kit",
               "license": null,
               "msrv": "n/a",
@@ -78,7 +78,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-24T14:45:25Z",
+        "updated_at": "2026-12-26T13:03:17Z",
         "ver": 1
       },
       "docs": {
@@ -92,21 +92,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-24T14:45:25Z",
+        "updated_at": "2026-12-26T13:03:17Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 3,
+          "commits_90d": 5,
           "contributors": 1,
-          "last_commit_age_days": 9,
+          "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-24T14:45:25Z",
+        "updated_at": "2026-12-26T13:03:17Z",
         "ver": 1
       },
       "graph": {
@@ -120,7 +120,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-24T14:45:25Z",
+        "updated_at": "2026-12-26T13:03:17Z",
         "ver": 1
       },
       "platform": {
@@ -139,7 +139,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-24T14:45:24Z",
+        "updated_at": "2026-12-26T13:03:16Z",
         "ver": 1
       },
       "security": {
@@ -151,7 +151,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-24T14:45:24Z",
+        "updated_at": "2026-12-26T13:03:16Z",
         "ver": 1
       },
       "size": {
@@ -161,7 +161,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-24T14:45:25Z",
+        "updated_at": "2026-12-26T13:03:17Z",
         "ver": 1
       }
     },
@@ -179,7 +179,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/conformance-kit",
         "unit": "count",
-        "value": 85
+        "value": 89
       },
       {
         "label": "measured",
@@ -193,14 +193,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/conformance-kit/actions",
         "unit": "ratio",
-        "value": 0.167
+        "value": 0.125
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/conformance-kit/actions",
         "unit": "count",
-        "value": 6
+        "value": 8
       },
       {
         "label": "measured",
@@ -215,6 +215,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-24T14:45:25Z",
+  "updated_at": "2026-12-26T13:03:17Z",
   "ver": 1
 }
